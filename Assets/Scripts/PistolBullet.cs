@@ -3,7 +3,7 @@ using UnityEngine;
 [RequireComponent(typeof(LineRenderer))]
 public sealed class PistolBullet : MonoBehaviour
 {
-    private const float MaxDistance = 100f;
+    public const float MaxDistance = 100f;
     private const float TrailLength = 0.8f;
 
     private LineRenderer tracer;

@@ -130,8 +130,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4ba357b793939e04d84a76f314bb973b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  maximumHealth: 100
-  killReward: 25
+  maximumHealth: 20
+  killReward: 2
 --- !u!114 &5798504871772878406
 MonoBehaviour:
   m_ObjectHideFlags: 0

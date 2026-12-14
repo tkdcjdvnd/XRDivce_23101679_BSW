@@ -45,7 +45,7 @@ public sealed class EnemyHealthBar : MonoBehaviour
         if (viewer == null)
             viewer = Camera.main;
 
-        bar.position = transform.position + Vector3.up * heightAboveFeet;
+        bar.position = transform.position + Vector3.up * (heightAboveFeet * transform.lossyScale.y);
         if (viewer != null)
             bar.rotation = viewer.transform.rotation;
 
